@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Galería de Imágenes</h1>
+            <p class="subtitle">Cargando imágenes desde Pexels API</p>
+        </header>
+
+        <div id="loading" class="loading">
+            <p>Cargando imágenes...</p>
+        </div>
+
+        <div id="error" class="error" style="display: none;">
+            <p>Hubo un problema al cargar las imágenes. Por favor, intenta nuevamente.</p>
+        </div>
+
+        <main id="gallery" class="gallery"></main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

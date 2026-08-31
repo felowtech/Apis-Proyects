@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <p class="app__eyebrow">Pokémon</p>
+        <h1>Pokédex</h1>
+      </header>
+
+      <section class="search-panel">
+        <form id="search-form" class="search-form" novalidate>
+          <label class="sr-only" for="pokemon-input">Buscar Pokémon</label>
+          <input
+            id="pokemon-input"
+            type="text"
+            name="pokemon"
+            placeholder="Escribe un nombre o número"
+            autocomplete="off"
+          />
+          <button type="submit">Buscar</button>
+        </form>
+      </section>
+
+      <div id="message" class="message" aria-live="polite"></div>
+
+      <section id="pokemon-card" class="pokemon-card hidden" aria-live="polite"></section>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
